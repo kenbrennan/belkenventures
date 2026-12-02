@@ -170,6 +170,12 @@ export default function App() {
             <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 7l5 5m0 0l-5 5m5-5H6" /></svg>
           </a>
           <p className="mt-4 text-sm text-gray-500">No commitment. No pressure. Just clarity.</p>
+          <div className="mt-6 pt-6 border-t border-white/10">
+            <p className="text-sm text-gray-400 mb-3">Not ready for a call? Tell us what you need first.</p>
+            <a href="https://tally.so/r/0VONay" target="_blank" rel="noopener" className="inline-flex items-center gap-2 px-6 py-3 border border-white/20 hover:border-blue-500/50 text-gray-300 hover:text-white rounded-xl text-sm font-medium transition-all">
+              Get in Touch →
+            </a>
+          </div>
         </div>
       </Section>
 
@@ -189,6 +195,7 @@ export default function App() {
               <div className="space-y-2 text-sm text-gray-400">
                 <a href="https://belken.gumroad.com" target="_blank" rel="noopener" className="block hover:text-white transition">Gumroad Store</a>
                 <a href="https://calendly.com/belkenbot/free-30-min-discovery-call" target="_blank" rel="noopener" className="block hover:text-white transition">Book a Call</a>
+                <a href="https://tally.so/r/0VONay" target="_blank" rel="noopener" className="block hover:text-white transition">Get in Touch</a>
                 <a href="mailto:info@belken.ai" className="block hover:text-white transition">info@belken.ai</a>
               </div>
             </div>
