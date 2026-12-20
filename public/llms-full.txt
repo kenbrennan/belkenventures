@@ -3,7 +3,7 @@ Source: https://belken.ai/ (facts drawn from the live pages)
 Last updated: 2026-10-11
 
 ABOUT BELKEN
-Belken (legal name BelKen Ventures Inc) builds and runs autonomous operations for local service businesses. Belken does not just hand over software. It designs the system once, wires it into the tools a business already uses, and operates it on the business's behalf. Contact: info@belken.ai. Book a free call: https://calendly.com/belkenbot/free-30-min-discovery-call.
+Belken (legal name Belken Ventures Inc) builds and runs autonomous operations for local service businesses. Belken does not just hand over software. It designs the system once, wires it into the tools a business already uses, and operates it on the business's behalf. Contact: info@belken.ai. Book a free call: https://calendly.com/belkenbot/free-30-min-discovery-call.
 
 =====================================================================
 OFFER 1: AI RECEPTIONIST
