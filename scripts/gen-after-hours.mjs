@@ -397,7 +397,7 @@ function page(t) {
   }
   const orgSchema = {
     '@context': 'https://schema.org', '@type': 'Organization', '@id': 'https://belken.ai/#organization',
-    name: 'Belken', legalName: 'BelKen Ventures Inc', url: 'https://belken.ai/', logo: 'https://belken.ai/favicon-512.png', email: 'info@belken.ai',
+    name: 'Belken', legalName: 'Belken Ventures Inc', url: 'https://belken.ai/', logo: 'https://belken.ai/favicon-512.png', email: 'info@belken.ai',
     description: 'Belken sets up and runs an after-hours phone line for local trade businesses. It answers the calls your crew cannot get to, captures the problem, address, and callback number, and hands them to your team.',
   }
   return `<!DOCTYPE html>
@@ -605,7 +605,7 @@ function page(t) {
         <a href="mailto:info@belken.ai">info@belken.ai</a>
       </div>
     </div>
-    <div class="foot-base">© 2026 Belken · BelKen Ventures Inc · US-based · Demo line is a fictional shop and the voice is AI</div>
+    <div class="foot-base">© 2026 Belken · Belken Ventures Inc · US-based · Demo line is a fictional shop and the voice is AI</div>
   </div>
 </footer>
 

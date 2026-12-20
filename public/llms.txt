@@ -1,6 +1,6 @@
 # Belken
 
-> Belken (BelKen Ventures Inc) builds and runs autonomous operations for local service businesses. Its flagship offer, OpenClaw, is a production-grade multi-agent system custom-designed for how a business runs and operated by Belken. The AI Receptionist is its ready-to-deploy product: an AI phone receptionist pre-tuned for local service businesses such as plumbers, HVAC companies, roofers, and electricians. Belken Studio is its self-serve video product that turns a script into a short-form video with an AI avatar and captions.
+> Belken (Belken Ventures Inc) builds and runs autonomous operations for local service businesses. Its flagship offer, OpenClaw, is a production-grade multi-agent system custom-designed for how a business runs and operated by Belken. The AI Receptionist is its ready-to-deploy product: an AI phone receptionist pre-tuned for local service businesses such as plumbers, HVAC companies, roofers, and electricians. Belken Studio is its self-serve video product that turns a script into a short-form video with an AI avatar and captions.
 
 For a plain-text, answer-first description of every offer, see [/llms-full.txt](https://belken.ai/llms-full.txt).
 
